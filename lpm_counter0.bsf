@@ -52,7 +52,7 @@ applicable agreement for further details.
 		(line (pt 144 64)(pt 128 64)(line_width 3))
 	)
 	(drawing
-		(text "modulus 50000000" (rect 20 29 146 72)(font "Arial" ))
+		(text "modulus 1" (rect 69 29 193 72)(font "Arial" ))
 		(text "up counter" (rect 70 21 197 56)(font "Arial" ))
 		(line (pt 16 16)(pt 16 96))
 		(line (pt 16 16)(pt 128 16))
